@@ -16,3 +16,5 @@ The child must also be physically capable of sending and receiving sound signals
   Human infants are helped in their language acquisition typically by the behavior of older children and adults in the home environment who provide language samples, for the child. Adults such as mom, dad and the grandparents tend not to address the little child before them as if they are involved in normal adult-to-adult conversation, they try and give the young child a babytalk  conversation such as short words easy for them to pronunce and understand.
 
 ![**babytalk**](https://www.uni-erfurt.de/fileadmin/_processed_/csm_erwerbgr_26408827bb.jpg)
+
+Information taken from the book *"The Study of Language"* by **Goerge Yule**.
