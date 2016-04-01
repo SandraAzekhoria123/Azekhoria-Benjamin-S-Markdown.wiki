@@ -17,4 +17,6 @@ The child must also be physically capable of sending and receiving sound signals
 
 ![**babytalk**](https://www.uni-erfurt.de/fileadmin/_processed_/csm_erwerbgr_26408827bb.jpg)
 
-Information taken from the book *"The Study of Language"* by **Goerge Yule**.
+Information taken from the book *"The Study of Language"* by **Goerge Yule.**
+
+**Esta es mi práctica 2 de LMWeb 2016.**
